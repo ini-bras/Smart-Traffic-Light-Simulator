@@ -18,3 +18,4 @@ Aplikasi desktop berbasis **Java Swing** untuk simulasi lampu lalu lintas adapti
 ## Cara Menjalankan
 1. Jalankan `compile.bat` untuk mengompilasi semua file Java ke folder `out\`.
 2. Jalankan `run.bat` untuk membuka aplikasi desktop.
+# Smart-Traffic-Light-Simulator
