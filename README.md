@@ -1,6 +1,6 @@
 # Smart Traffic Light Simulator
 
-Aplikasi desktop berbasis **Java Swing** untuk simulasi lampu lalu lintas adaptif pada persimpangan empat arah (Utara, Timur, Selatan, Barat), dikembangkan sesuai dokumen OOA dan OOD pada `LAPORAN UJIAN AKHIR SEMESTER.docx`.
+Aplikasi desktop berbasis **Java Swing** untuk simulasi lampu lalu lintas adaptif pada persimpangan empat arah (Utara, Timur, Selatan, Barat), dikembangkan sesuai dokumen OOA dan OOD.
 
 ## Penerapan Konsep PBO
 - **Abstraction**: Kelas abstrak `Vehicle` dengan method abstrak `getWeight()` dan `getTypeName()`.
@@ -18,4 +18,8 @@ Aplikasi desktop berbasis **Java Swing** untuk simulasi lampu lalu lintas adapti
 ## Cara Menjalankan
 1. Jalankan `compile.bat` untuk mengompilasi semua file Java ke folder `out\`.
 2. Jalankan `run.bat` untuk membuka aplikasi desktop.
-# Smart-Traffic-Light-Simulator
+
+## Anggota Kelompok
+- Hardiana (257006111150)
+- Muhammad Nibras Zahran Irawan (257006111167)
+- Machdilhuda Barkah Gumilar (257006111168)
